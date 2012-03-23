@@ -1,4 +1,4 @@
 Welcome to the Wintersmith wiki mortal!
 
-* [Plugins](plugins)
-* [Showcase](showcase)
+* [[Plugins|plugins]]
+* [[Showcase|showcase]]
