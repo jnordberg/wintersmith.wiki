@@ -1,0 +1,25 @@
+
+Plugin listing. If you write a plugin feel free to add it to this list.
+
+## Content Plugins
+
+### [wintersmith-stylus](https://github.com/jnwng/wintersmith-stylus)
+
+[Stylus](https://github.com/learnboost/stylus) plugin that renders `.styl` files to `.css`
+
+
+### [wintersmith-less](https://github.com/jnordberg/wintersmith-less)
+
+[LESS](http://lesscss.org/) plugin that renders `.less` to `.css`
+
+
+### [wintersmith-jacker](https://github.com/jnordberg/wintersmith-jacker)
+
+Client side JavaScript and CoffeeScript module packager plugin. Make sure to check out [the example](https://github.com/jnordberg/wintersmith-jacker/tree/master/example).
+
+
+## Template Plugins
+
+### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
+
+Adds support for [Swig](https://github.com/paularmstrong/swig) templates
