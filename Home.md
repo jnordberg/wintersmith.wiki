@@ -1,1 +1,4 @@
-Welcome to the wintersmith wiki!
+Welcome to the Wintersmith wiki mortal!
+
+* [Plugins](plugins)
+* [Showcase](showcase)
