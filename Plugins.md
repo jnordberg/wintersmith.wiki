@@ -1,4 +1,3 @@
-
 Plugin listing. If you write a plugin feel free to add it to this list.
 
 ## Content Plugins
@@ -17,6 +16,9 @@ Plugin listing. If you write a plugin feel free to add it to this list.
 
 Client side JavaScript and CoffeeScript module packager plugin. Make sure to check out [the example](https://github.com/jnordberg/wintersmith-jacker/tree/master/example).
 
+### [wintersmith-coffee](https://github.com/mnmly/wintersmith-coffee)
+
+[CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
 
 ## Template Plugins
 
