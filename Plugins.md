@@ -20,6 +20,13 @@ Client side JavaScript and CoffeeScript module packager plugin. Make sure to che
 
 [CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
 
+### [wintersmith-browserify](https://github.com/jnordberg/wintersmith-browserify)
+
+> browser-side require() the node.js way
+
+[browserify](https://github.com/substack/node-browserify) plugin that follows `.js` files require() calls and bundles them
+
+
 ## Template Plugins
 
 ### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
