@@ -26,6 +26,9 @@ Client side JavaScript and CoffeeScript module packager plugin. Make sure to che
 
 [browserify](https://github.com/substack/node-browserify) plugin that follows `.js` files require() calls and bundles them
 
+### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
+
+[Sass](http://sass-lang.com/) plugin that renders `.scss` to `.css` using the sass ruby gem.
 
 ## Template Plugins
 
