@@ -20,6 +20,10 @@ Client side JavaScript and CoffeeScript module packager plugin. Make sure to che
 
 [CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
 
+### [wintersmith-sibilant](https://github.com/joefiorini/wintersmith-sibilant)
+
+[Sibilant.js](http://sibilantjs.info/) plugin that renders `.sibilant` to `.js`. Get some Lisp in your Javascript!
+
 ### [wintersmith-browserify](https://github.com/jnordberg/wintersmith-browserify)
 
 > browser-side require() the node.js way
