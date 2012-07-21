@@ -2,6 +2,10 @@ Plugin listing. If you write a plugin feel free to add it to this list.
 
 ## Content Plugins
 
+### [wintersmith-perian](https://github.com/DAddYE/wintersmith-perian)
+
+All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
+
 ### [wintersmith-stylus](https://github.com/jnwng/wintersmith-stylus)
 
 [Stylus](https://github.com/learnboost/stylus) plugin that renders `.styl` files to `.css`
