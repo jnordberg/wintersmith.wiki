@@ -44,6 +44,6 @@ Client side JavaScript and CoffeeScript module packager plugin. Make sure to che
 
 Adds support for [Swig](https://github.com/paularmstrong/swig) templates
 
-### [wintersmith-hogan](https://github.com/seanfridman/wintersmith-hogan)
+### [wintersmith-hogan](https://github.com/sfrdmn/wintersmith-hogan)
 
 Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
