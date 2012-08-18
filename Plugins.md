@@ -38,6 +38,10 @@ Client side JavaScript and CoffeeScript module packager plugin. Make sure to che
 
 [Sass](http://sass-lang.com/) plugin that renders `.scss` to `.css` using the sass ruby gem.
 
+### [wintersmith-pandoc](https://github.com/lhagan/wintersmith-pandoc)
+
+Renders markdown content using [Pandoc](http://johnmacfarlane.net/pandoc/) instead of [marked](https://github.com/chjj/marked).
+
 ## Template Plugins
 
 ### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
