@@ -51,3 +51,7 @@ Adds support for [Swig](https://github.com/paularmstrong/swig) templates
 ### [wintersmith-hogan](https://github.com/sfrdmn/wintersmith-hogan)
 
 Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
+
+### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
+
+Adds support for [ejs](https://github.com/visionmedia/ejs) templates
