@@ -55,3 +55,7 @@ Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
 ### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
 
 Adds support for [ejs](https://github.com/visionmedia/ejs) templates
+
+### [wintersmith-poptags](https://github.com/8legd/wintersmith-poptags)
+
+Adds support for [poptags](https://github.com/webpop/poptags) templates
