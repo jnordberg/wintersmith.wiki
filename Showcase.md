@@ -8,3 +8,4 @@ Webpages and webapps built using Wintersmith. Feel free to add yours to the list
 * [jonahkagan.me](http://jonahkagan.me) ([source](http://github.com/jonahkagan/jonahkagan.me)) - personal portfolio site
 * [Juan Olvera](http://juanolvera.com/blog) - personal blog
 * [Chris Buttery](http://chrisbuttery.com) - Personal Blog
+* [Olivier Bazoud](http://blog.bazoud.com) ([source](https://github.com/obazoud/blog.bazoud.com)) - Personal Blog
