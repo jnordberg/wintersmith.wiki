@@ -59,3 +59,7 @@ Adds support for [ejs](https://github.com/visionmedia/ejs) templates
 ### [wintersmith-poptags](https://github.com/8legd/wintersmith-poptags)
 
 Adds support for [poptags](https://github.com/webpop/poptags) templates
+
+### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
+
+Adds support for [nunjucks](http://nunjucks.jlongster.com/)
