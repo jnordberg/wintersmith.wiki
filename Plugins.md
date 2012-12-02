@@ -2,59 +2,57 @@ Plugin listing. If you write a plugin feel free to add it to this list.
 
 ## Content Plugins
 
-### [wintersmith-perian](https://github.com/DAddYE/wintersmith-perian)
-
-All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
-
-### [wintersmith-stylus](https://github.com/jnwng/wintersmith-stylus)
-
-[Stylus](https://github.com/learnboost/stylus) plugin that renders `.styl` files to `.css`
-
-
-### [wintersmith-less](https://github.com/jnordberg/wintersmith-less)
-
-[LESS](http://lesscss.org/) plugin that renders `.less` to `.css`
-
-
-### [wintersmith-jacker](https://github.com/jnordberg/wintersmith-jacker)
-
-Client side JavaScript and CoffeeScript module packager plugin. Make sure to check out [the example](https://github.com/jnordberg/wintersmith-jacker/tree/master/example).
-
-### [wintersmith-coffee](https://github.com/mnmly/wintersmith-coffee)
-
-[CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
-
-### [wintersmith-sibilant](https://github.com/joefiorini/wintersmith-sibilant)
-
-[Sibilant.js](http://sibilantjs.info/) plugin that renders `.sibilant` to `.js`. Get some Lisp in your Javascript!
-
 ### [wintersmith-browserify](https://github.com/jnordberg/wintersmith-browserify)
 
 > browser-side require() the node.js way
 
 [browserify](https://github.com/substack/node-browserify) plugin that follows `.js` files require() calls and bundles them
 
-### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
+### [wintersmith-coffee](https://github.com/mnmly/wintersmith-coffee)
 
-[Sass](http://sass-lang.com/) plugin that renders `.scss` to `.css` using the sass ruby gem.
+[CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
+
+### [wintersmith-jacker](https://github.com/jnordberg/wintersmith-jacker)
+
+Client side JavaScript and CoffeeScript module packager plugin. Make sure to check out [the example](https://github.com/jnordberg/wintersmith-jacker/tree/master/example).
+
+### [wintersmith-kelvin](https://github.com/christophercliff/wintersmith-kelvin)
+
+A production-ready asset management plugin.
+
+### [wintersmith-less](https://github.com/jnordberg/wintersmith-less)
+
+[LESS](http://lesscss.org/) plugin that renders `.less` to `.css`
 
 ### [wintersmith-pandoc](https://github.com/lhagan/wintersmith-pandoc)
 
 Renders markdown content using [Pandoc](http://johnmacfarlane.net/pandoc/) instead of [marked](https://github.com/chjj/marked).
 
+### [wintersmith-perian](https://github.com/DAddYE/wintersmith-perian)
+
+All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
+
+### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
+
+[Sass](http://sass-lang.com/) plugin that renders `.scss` to `.css` using the sass ruby gem.
+
+### [wintersmith-sibilant](https://github.com/joefiorini/wintersmith-sibilant)
+
+[Sibilant.js](http://sibilantjs.info/) plugin that renders `.sibilant` to `.js`. Get some Lisp in your Javascript!
+
+### [wintersmith-stylus](https://github.com/jnwng/wintersmith-stylus)
+
+[Stylus](https://github.com/learnboost/stylus) plugin that renders `.styl` files to `.css`
+
 ## Template Plugins
-
-### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
-
-Adds support for [Swig](https://github.com/paularmstrong/swig) templates
-
-### [wintersmith-hogan](https://github.com/sfrdmn/wintersmith-hogan)
-
-Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
 
 ### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
 
 Adds support for [ejs](https://github.com/visionmedia/ejs) templates
+
+### [wintersmith-hogan](https://github.com/sfrdmn/wintersmith-hogan)
+
+Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
 
 ### [wintersmith-poptags](https://github.com/8legd/wintersmith-poptags)
 
@@ -63,3 +61,7 @@ Adds support for [poptags](https://github.com/webpop/poptags) templates
 ### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
 
 Adds support for [nunjucks](http://nunjucks.jlongster.com/)
+
+### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
+
+Adds support for [Swig](https://github.com/paularmstrong/swig) templates
