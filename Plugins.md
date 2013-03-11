@@ -69,3 +69,7 @@ Adds support for [nunjucks](http://nunjucks.jlongster.com/)
 ### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
 
 Adds support for [Swig](https://github.com/paularmstrong/swig) templates
+
+### [wintersmith-xmlb](https://github.com/stantont/wintersmith-xmlb)
+
+Adds support for [xmlb](https://github.com/jaredhanson/xmlb) templates
