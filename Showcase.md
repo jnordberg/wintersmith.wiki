@@ -14,3 +14,4 @@ Webpages and webapps built using Wintersmith. Feel free to add yours to the list
 * [Furkot Help](http://help.furkot.com) - Help pages for [Furkot - Road Trip Planner](http://furkot.com)
 * [Kadıköy](http://www.ikdkadikoy.com/) - Edu pages
 * [Matthew Newton](http://mnewton.com) - Personal Website & Blog ([source](https://github.com/mnewt/mnewt.github.com))
+* [MrFrisby](http://mrfrisby.com) - Personal Website & Blog ([source](https://github.com/scfrisby/mrfrisby.com/))
