@@ -48,6 +48,10 @@ All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
 
 [Stylus](https://github.com/learnboost/stylus) plugin that renders `.styl` files to `.css`
 
+### [wintersmith-csv](https://github.com/alnorth29/wintersmith-csv)
+
+Parses `.csv` files and adds the data in them to the content tree.
+
 ## Template Plugins
 
 ### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
