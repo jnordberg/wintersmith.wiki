@@ -77,3 +77,7 @@ Adds support for [Swig](https://github.com/paularmstrong/swig) templates
 ### [wintersmith-xmlb](https://github.com/stantont/wintersmith-xmlb)
 
 Adds support for [xmlb](https://github.com/jaredhanson/xmlb) templates
+
+### [wintersmith-siml](https://github.com/wooorm/wintersmith-siml)
+
+Adds support for [siml](https://github.com/padolsey/SIML) templates
