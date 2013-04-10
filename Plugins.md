@@ -58,6 +58,10 @@ Parses `.csv` files and adds the data in them to the content tree.
 
 Adds support for [ejs](https://github.com/visionmedia/ejs) templates
 
+### [wintersmith-haml](https://github.com/sigil66/wintersmith-haml)
+
+Adds support for [haml](https://github.com/creationix/haml-js) templates
+
 ### [wintersmith-hogan](https://github.com/sfrdmn/wintersmith-hogan)
 
 Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
