@@ -52,6 +52,10 @@ All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
 
 Parses `.csv` files and adds the data in them to the content tree.
 
+### [wintersmith-clean-css](https://github.com/bcowdery/wintersmith-clean-css)
+
+Minifies `.css` files using [Clean-CSS](https://github.com/GoalSmashers/clean-css), ignoring already minified files (ending in `.min.css`).
+
 ## Template Plugins
 
 ### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
