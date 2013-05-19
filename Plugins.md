@@ -40,6 +40,10 @@ All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
 
 [Sass](http://sass-lang.com/) plugin that renders `.scss` to `.css` using the sass ruby gem.
 
+### [wintersmith-showdown](https://github.com/lhagan/wintersmith-showdown)
+
+Renders markdown content using [a modified version of Showdown](https://github.com/lhagan/showdown) instead of [marked](https://github.com/chjj/marked). Pure JS and has 'extra' features similar to the Pandoc plugin.
+
 ### [wintersmith-sibilant](https://github.com/joefiorini/wintersmith-sibilant)
 
 [Sibilant.js](http://sibilantjs.info/) plugin that renders `.sibilant` to `.js`. Get some Lisp in your Javascript!
