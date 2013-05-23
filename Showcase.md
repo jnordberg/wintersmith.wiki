@@ -6,7 +6,7 @@ Webpages and webapps built using Wintersmith. Feel free to add yours to the list
 * [oyunlar](http://www.flashoyunlarioyna.com)
 * [tlvince-portfolio](http://portfolio.tlvince.com/) ([source](https://github.com/tlvince/portfolio))
 * [jonahkagan.me](http://jonahkagan.me) ([source](http://github.com/jonahkagan/jonahkagan.me)) - personal portfolio site
-* [Juan Olvera](http://juanolvera.com/blog) - personal blog
+* [Juan Olvera](http://juanolvera.com) - personal blog
 * [Chris Buttery](http://chrisbuttery.com) - Personal Blog
 * [Olivier Bazoud](http://blog.bazoud.com) ([source](https://github.com/obazoud/blog.bazoud.com)) - Personal Blog
 * [Saneef Ansari] (http://saneef.com) - Personal Website
