@@ -93,3 +93,9 @@ Adds support for [xmlb](https://github.com/jaredhanson/xmlb) templates
 ### [wintersmith-siml](https://github.com/wooorm/wintersmith-siml)
 
 Adds support for [siml](https://github.com/padolsey/SIML) templates
+
+## Generator Plugins
+
+### [wintersmith-component](https://github.com/lvivier/wintersmith-component)
+
+[Component](https://github.com/component/component) plugin for building better web applications with wintersmith.
