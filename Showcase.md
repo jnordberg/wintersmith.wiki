@@ -9,6 +9,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [MrFrisby](http://mrfrisby.com) - Personal Website & Blog ([source](https://github.com/scfrisby/mrfrisby.com/))
 * [Chris Buttery](http://chrisbuttery.com) - Personal Blog ([source](https://github.com/chrisbuttery/chrisbuttery.com)
 * [Juan Olvera](http://juanolvera.com) - personal blog ([source](https://github.com/thinkxl/blog))
+* [Robert Katzki](http://katzki.de) - Personal Website ([source](https://github.com/ro-ka/ro-ka.github.io))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
