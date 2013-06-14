@@ -94,6 +94,10 @@ Adds support for [xmlb](https://github.com/jaredhanson/xmlb) templates
 
 Adds support for [siml](https://github.com/padolsey/SIML) templates
 
+### [wintersmith-handlebars](https://github.com/tnguyen14/wintersmith-handlebars)
+
+Adds support for [handlebars](https://github.com/wycats/handlebars.js/) templates
+
 ## Generator Plugins
 
 ### [wintersmith-component](https://github.com/lvivier/wintersmith-component)
