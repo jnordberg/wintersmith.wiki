@@ -10,7 +10,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Chris Buttery](http://chrisbuttery.com) - Personal Blog ([source](https://github.com/chrisbuttery/chrisbuttery.com)
 * [Juan Olvera](http://juanolvera.com) - personal blog ([source](https://github.com/thinkxl/blog))
 * [Robert Katzki](http://katzki.de) - Personal Website ([source](https://github.com/ro-ka/ro-ka.github.io))
-* [Undoware](https://undoware.ca) - UX Journal ([source](https://github.com/undoware/www-undoware-ca)
+* [Undoware](https://undoware.ca) - UX Journal ([source](https://github.com/undoware/www-undoware-ca))
 * [Monty's Sammelsurium](http://blog.pagansoft.de) - Personal Blog ([source](https://github.com/magicmonty/blog))
 - [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
 
