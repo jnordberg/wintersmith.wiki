@@ -12,7 +12,8 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Robert Katzki](http://katzki.de) - Personal Website ([source](https://github.com/ro-ka/ro-ka.github.io))
 * [Undoware](https://undoware.ca) - UX Journal ([source](https://github.com/undoware/www-undoware-ca))
 * [Monty's Sammelsurium](http://blog.pagansoft.de) - Personal Blog ([source](https://github.com/magicmonty/blog))
-- [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
+* [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
+* [Blake Embrey](http://blakeembrey.com) - Personal Blog ([source](https://github.com/blakeembrey/blakeembrey.com))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
