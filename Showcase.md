@@ -14,6 +14,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Monty's Sammelsurium](http://blog.pagansoft.de) - Personal Blog ([source](https://github.com/magicmonty/blog))
 * [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
 * [Blake Embrey](http://blakeembrey.com) - Personal Blog ([source](https://github.com/blakeembrey/blakeembrey.com))
+* [The rootless wanderer](http://blog.sanjeevonline.com/) - Personal Blog ([source](https://github.com/sanjeevonline/blog.sanjeevonline.com))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
