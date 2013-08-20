@@ -98,6 +98,10 @@ Adds support for [siml](https://github.com/padolsey/SIML) templates
 
 Adds support for [handlebars](https://github.com/wycats/handlebars.js/) templates
 
+### [wintersmith-liquid](https://bitbucket.org/xorcode/wintersmith-liquid)
+
+Adds support for [liquid](https://github.com/Shopify/liquid) templates
+
 ## Generator Plugins
 
 ### [wintersmith-component](https://github.com/lvivier/wintersmith-component)
