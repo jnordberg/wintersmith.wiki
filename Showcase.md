@@ -15,6 +15,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
 * [Blake Embrey](http://blakeembrey.com) - Personal Blog ([source](https://github.com/blakeembrey/blakeembrey.com))
 * [The rootless wanderer](http://blog.sanjeevonline.com/) - Personal blog based on Wintersmith and Twitter bootstrap ([source](https://github.com/sanjeevonline/blog.sanjeevonline.com))
+* [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
