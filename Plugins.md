@@ -60,6 +60,10 @@ Parses `.csv` files and adds the data in them to the content tree.
 
 Minifies `.css` files using [Clean-CSS](https://github.com/GoalSmashers/clean-css), ignoring already minified files (ending in `.min.css`).
 
+### [wintersmith-yaml](https://github.com/tlvince/wintersmith-yaml)
+
+Parses `.yaml` files and adds the data in them to the content tree.
+
 ## Template Plugins
 
 ### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
