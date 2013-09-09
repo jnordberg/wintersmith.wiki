@@ -1,70 +1,71 @@
-Plugin listing. If you write a plugin feel free to add it to this list.
-
-## Content Plugins
+Plugin listing. If you write a plugin feel free to add it to this list. Plugins published on npm with the keyword `wintersmith-plugin` will also show up in the command line tool's plugin listing `wintersmith plugin list`.
 
 ### [wintersmith-browserify](https://github.com/jnordberg/wintersmith-browserify)
 
 > browser-side require() the node.js way
 
-[browserify](https://github.com/substack/node-browserify) plugin that follows `.js` files require() calls and bundles them
+[browserify](https://github.com/substack/node-browserify) plugin that follows `.js` and `.coffee` files require() calls and bundles them.
 
-### [wintersmith-coffee](https://github.com/mnmly/wintersmith-coffee)
-
-[CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
-
-### [wintersmith-jacker](https://github.com/jnordberg/wintersmith-jacker)
-
-Client side JavaScript and CoffeeScript module packager plugin. Make sure to check out [the example](https://github.com/jnordberg/wintersmith-jacker/tree/master/example).
-
-### [wintersmith-snockets](https://github.com/RayViljoen/wintersmith-snockets)
-
-[Snockets](https://github.com/TrevorBurnham/snockets) concatenation and minification plugin for both `.coffee` & `.js` files.
-
-### [wintersmith-kelvin](https://github.com/christophercliff/wintersmith-kelvin)
-
-A production-ready asset management plugin.
-
-### [wintersmith-less](https://github.com/jnordberg/wintersmith-less)
-
-[LESS](http://lesscss.org/) plugin that renders `.less` to `.css`
 
 ### [wintersmith-pandoc](https://github.com/lhagan/wintersmith-pandoc)
 
 Renders markdown content using [Pandoc](http://johnmacfarlane.net/pandoc/) instead of [marked](https://github.com/chjj/marked).
 
-### [wintersmith-perian](https://github.com/DAddYE/wintersmith-perian)
 
-All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
+### [wintersmith-component](https://github.com/lvivier/wintersmith-component)
+
+[Component](https://github.com/component/component) plugin for building better web applications with wintersmith.
+
+
+### [wintersmith-coffee](https://github.com/mnmly/wintersmith-coffee)
+
+[CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
+
+
+### [wintersmith-less](https://github.com/jnordberg/wintersmith-less)
+
+[LESS](http://lesscss.org/) plugin that renders `.less` to `.css`
+
+
+### [wintersmith-node-sass](https://github.com/semfact/wintersmith-node-sass)
+
+Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com/andrew/node-sass) and optionally minifies them using [clean-css](https://github.com/GoalSmashers/clean-css).
+
 
 ### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
 
 [Sass](http://sass-lang.com/) plugin that renders `.scss` to `.css` using the sass ruby gem.
 
+
 ### [wintersmith-showdown](https://github.com/lhagan/wintersmith-showdown)
 
 Renders markdown content using [a modified version of Showdown](https://github.com/lhagan/showdown) instead of [marked](https://github.com/chjj/marked). Pure JS and has 'extra' features similar to the Pandoc plugin.
 
-### [wintersmith-sibilant](https://github.com/joefiorini/wintersmith-sibilant)
-
-[Sibilant.js](http://sibilantjs.info/) plugin that renders `.sibilant` to `.js`. Get some Lisp in your Javascript!
 
 ### [wintersmith-stylus](https://github.com/jnwng/wintersmith-stylus)
 
 [Stylus](https://github.com/learnboost/stylus) plugin that renders `.styl` files to `.css`
 
+
 ### [wintersmith-csv](https://github.com/alnorth29/wintersmith-csv)
 
 Parses `.csv` files and adds the data in them to the content tree.
 
-### [wintersmith-clean-css](https://github.com/bcowdery/wintersmith-clean-css)
-
-Minifies `.css` files using [Clean-CSS](https://github.com/GoalSmashers/clean-css), ignoring already minified files (ending in `.min.css`).
 
 ### [wintersmith-yaml](https://github.com/tlvince/wintersmith-yaml)
 
 Parses `.yaml` files and adds the data in them to the content tree.
 
+
 ## Template Plugins
+
+### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
+
+Adds support for [nunjucks](http://nunjucks.jlongster.com/)
+
+### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
+
+Adds support for [Swig](https://github.com/paularmstrong/swig) templates
 
 ### [wintersmith-ejs](https://github.com/stephenallred/wintersmith-ejs)
 
@@ -82,14 +83,6 @@ Adds support for [Hogan.js](https://github.com/twitter/hogan.js) templates
 
 Adds support for [poptags](https://github.com/webpop/poptags) templates
 
-### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
-
-Adds support for [nunjucks](http://nunjucks.jlongster.com/)
-
-### [wintersmith-swig](https://github.com/jnordberg/wintersmith-swig)
-
-Adds support for [Swig](https://github.com/paularmstrong/swig) templates
-
 ### [wintersmith-xmlb](https://github.com/stantont/wintersmith-xmlb)
 
 Adds support for [xmlb](https://github.com/jaredhanson/xmlb) templates
@@ -106,8 +99,22 @@ Adds support for [handlebars](https://github.com/wycats/handlebars.js/) template
 
 Adds support for [liquid](https://github.com/Shopify/liquid) templates
 
-## Generator Plugins
 
-### [wintersmith-component](https://github.com/lvivier/wintersmith-component)
+## 1.0 plugins
 
-[Component](https://github.com/component/component) plugin for building better web applications with wintersmith.
+Plugins not compatible with Wintersmith 2.x. Go bug the authors about it ;) ([Plugin migration guide](https://github.com/jnordberg/wintersmith/wiki/2.0-plugin-migration))
+
+### [wintersmith-snockets](https://github.com/RayViljoen/wintersmith-snockets)
+[Snockets](https://github.com/TrevorBurnham/snockets) concatenation and minification plugin for both `.coffee` & `.js` files.
+
+### [wintersmith-kelvin](https://github.com/christophercliff/wintersmith-kelvin)
+A production-ready asset management plugin.
+
+### [wintersmith-perian](https://github.com/DAddYE/wintersmith-perian)
+All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
+
+### [wintersmith-sibilant](https://github.com/joefiorini/wintersmith-sibilant)
+[Sibilant.js](http://sibilantjs.info/) plugin that renders `.sibilant` to `.js`. Get some Lisp in your Javascript!
+
+### [wintersmith-clean-css](https://github.com/bcowdery/wintersmith-clean-css)
+Minifies `.css` files using [Clean-CSS](https://github.com/GoalSmashers/clean-css), ignoring already minified files (ending in `.min.css`).
