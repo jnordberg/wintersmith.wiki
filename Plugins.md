@@ -57,6 +57,11 @@ Parses `.csv` files and adds the data in them to the content tree.
 Parses `.yaml` files and adds the data in them to the content tree.
 
 
+### [wintersmith-uglifyjs](https://github.com/magicmonty/wintersmith-uglifyjs)
+
+Combines and compresses all configured `.js` files into a single file.
+
+
 ## Template Plugins
 
 ### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
