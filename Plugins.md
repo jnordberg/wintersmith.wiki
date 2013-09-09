@@ -7,6 +7,11 @@ Plugin listing. If you write a plugin feel free to add it to this list. Plugins 
 [browserify](https://github.com/substack/node-browserify) plugin that follows `.js` and `.coffee` files require() calls and bundles them.
 
 
+### [wintersmith-livereload](https://github.com/jnordberg/wintersmith-livereload)
+
+[LiveReload](https://github.com/livereload) plugin that reloads your browser when a file changes.
+
+
 ### [wintersmith-pandoc](https://github.com/lhagan/wintersmith-pandoc)
 
 Renders markdown content using [Pandoc](http://johnmacfarlane.net/pandoc/) instead of [marked](https://github.com/chjj/marked).
@@ -60,6 +65,18 @@ Parses `.yaml` files and adds the data in them to the content tree.
 ### [wintersmith-uglifyjs](https://github.com/magicmonty/wintersmith-uglifyjs)
 
 Combines and compresses all configured `.js` files into a single file.
+
+
+### [wintersmith-redirect](https://github.com/jnordberg/wintersmith-redirect)
+
+Plugin that provides url redirections where headers cannot be modified.
+
+
+### [wintersmith-jsbundler](https://github.com/jnordberg/wintersmith-jsbundler)
+
+Plugin that follows require calls in javascript and coffeescript files and bundles them.
+
+Uses [commonjs-everywhere](https://github.com/michaelficarra/commonjs-everywhere) and [escodegen](https://github.com/Constellation/escodegen).
 
 
 ## Template Plugins
