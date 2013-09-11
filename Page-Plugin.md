@@ -10,13 +10,15 @@ You can also create the filenames dynamically using a mini templating language.
 
 ### Available variables
 
-:year | Full year from page.date
-:month | Zero-padded month from page.date
-:day | Zero-padded day from page.date
-:title | Slugified version of page.title
-:basename | filename from @filepath
-:file | basename without file extension
-:ext | file extension
+name        | description
+------------|--------------------------
+`:year`     | Full year from page.date
+`:month`    | Zero-padded month from page.date
+`:day`      | Zero-padded day from page.date
+`:title`    | Slugified version of page.title
+`:basename` | filename from @filepath
+`:file`     | basename without file extension
+`:ext`      | file extension
 
 You can also run javascript by wrapping it in double moustaches `{{` `}}`, in that context
 this page instance is available as *page* and the environment as *env*.
@@ -37,4 +39,4 @@ this page instance is available as *page* and the environment as *env*.
     template: /otherdir/{{ page.metadata.category }}/:basename
     output: otherdir/the-category/myfile.md
 
-The default template is `':file.html'` and can be set using the `filenameTemplate` config key.
+The default template is `:file.html` and can be set using the `filenameTemplate` config key.
