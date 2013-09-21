@@ -16,7 +16,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Blake Embrey](http://blakeembrey.com) - Personal Blog ([source](https://github.com/blakeembrey/blakeembrey.com))
 * [The rootless wanderer](http://blog.sanjeevonline.com/) - Personal blog based on Wintersmith and Twitter bootstrap ([source](https://github.com/sanjeevonline/blog.sanjeevonline.com))
 * [BibViz Project](http://bibviz.com/) ([source](https://github.com/danielgtaylor/bibviz))
-* [Salehen Shovon Rahman](http://shovon.github.io) ([source](https://shovon/my-site))
+* [Salehen Shovon Rahman](http://shovon.github.io) - Personal website and blog ([source](https://shovon/my-site))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
