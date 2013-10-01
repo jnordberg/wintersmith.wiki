@@ -17,6 +17,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [The rootless wanderer](http://blog.sanjeevonline.com/) - Personal blog based on Wintersmith and Twitter bootstrap ([source](https://github.com/sanjeevonline/blog.sanjeevonline.com))
 * [BibViz Project](http://bibviz.com/) ([source](https://github.com/danielgtaylor/bibviz))
 * [Salehen Shovon Rahman](http://shovon.github.io) - Personal website and blog ([source](https://shovon/my-site))
+* [Tim Lupfer](http://www.slowtheory.com) - Personal website ([source](https://github.com/tlupfer/www.slowtheory.com))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
