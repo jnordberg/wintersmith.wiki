@@ -31,3 +31,5 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [MedExtra](https://www.medextra.com/) - Health Services
 * [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 * [Powma.com](http://powma.com) - Professional portfolio site
+* [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
+
