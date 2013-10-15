@@ -1,5 +1,8 @@
 Plugin listing. If you write a plugin feel free to add it to this list. Plugins published on npm with the keyword `wintersmith-plugin` will also show up in the command line tool's plugin listing `wintersmith plugin list`.
 
+### [wintersmith-nap](https://github.com/etabits/wintersmith-nap)
+Minimal plugin to connect wintersmith with nap
+
 ### [wintersmith-browserify](https://github.com/jnordberg/wintersmith-browserify)
 
 > browser-side require() the node.js way
