@@ -20,6 +20,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Salehen Shovon Rahman](http://shovon.github.io) - Personal website and blog ([source](https://shovon/my-site))
 * [Tim Lupfer](http://www.slowtheory.com) - Personal website ([source](https://github.com/tlupfer/www.slowtheory.com))
 * [scenicbyways.info](http://scenicbyways.info) - Descriptions, maps, and links to related info on over 800 America's scenic roads. ([source](https://github.com/))
+* [Paul C Pederson](http://paulcpederson.com) Personal blog of front-end designer/developer Paul C Pederson
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
