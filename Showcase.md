@@ -19,7 +19,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [BibViz Project](http://bibviz.com/) ([source](https://github.com/danielgtaylor/bibviz))
 * [Salehen Shovon Rahman](http://shovon.github.io) - Personal website and blog ([source](https://shovon/my-site))
 * [Tim Lupfer](http://www.slowtheory.com) - Personal website ([source](https://github.com/tlupfer/www.slowtheory.com))
-* [scenicbyways.info](http://scenicbyways.info) - Descriptions, maps, and links to related info on over 800 America's scenic roads. ([source](https://github.com/))
+* [scenicbyways.info](http://scenicbyways.info) - Descriptions, maps, and links to related info on over 800 America's scenic roads. ([source](https://github.com/code42day/byways))
 * [Paul C Pederson](http://paulcpederson.com) Personal blog of front-end designer/developer Paul C Pederson
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
@@ -34,4 +34,3 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
-
