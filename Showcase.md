@@ -21,6 +21,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Tim Lupfer](http://www.slowtheory.com) - Personal website ([source](https://github.com/tlupfer/www.slowtheory.com))
 * [scenicbyways.info](http://scenicbyways.info) - Descriptions, maps, and links to related info on over 800 America's scenic roads. ([source](https://github.com/code42day/byways))
 * [Paul C Pederson](http://paulcpederson.com) Personal blog of front-end designer/developer Paul C Pederson
+* [Particles & Waves](http://nason.us) Personal blog of Michael Nason ([source](https://github.com/nason/nason.github.io))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
