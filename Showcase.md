@@ -23,6 +23,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Paul C Pederson](http://paulcpederson.com) Personal blog of front-end designer/developer Paul C Pederson
 * [Particles & Waves](http://nason.us) Personal blog of Michael Nason ([source](https://github.com/nason/nason.github.io))
 * [Chad Lee](http://chadly.net) Personal website ([source](https://github.com/chadly/chadly.net))
+* [Samuel Ondrek](http://ondrek.me) Personal blog ([source](https://github.com/ondrek/blog))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
