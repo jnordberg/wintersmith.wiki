@@ -25,6 +25,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Chad Lee](http://chadly.net) Personal website ([source](https://github.com/chadly/chadly.net))
 * [Samuel Ondrek](http://ondrek.me) - Talking about Javascript, Node and UX ([source](https://github.com/ondrek/blog))
 * [Georg Nebehay](http://www.gnebehay.com) - Academic website, computer vision, object tracking ([source](https://github.com/gnebehay/gnebehay.com))
+* [The Cool Wei](http://thecoolwei.net) - Personal blog ([source](https://github.com/weiribao/weiribao.github.io))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
