@@ -26,6 +26,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Samuel Ondrek](http://ondrek.me) - Talking about Javascript, Node and UX ([source](https://github.com/ondrek/blog))
 * [Georg Nebehay](http://www.gnebehay.com) - Academic website, computer vision, object tracking ([source](https://github.com/gnebehay/gnebehay.com))
 * [The Cool Wei](http://thecoolwei.com) - Personal blog ([source](https://github.com/weiribao/weiribao.github.io))
+* [Do You Even Code](http://doyouevencode.com) - Personal blog ([source](https://github.com/bob1029/doyouevencode))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
