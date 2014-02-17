@@ -81,7 +81,10 @@ Plugin that follows require calls in javascript and coffeescript files and bundl
 
 Uses [commonjs-everywhere](https://github.com/michaelficarra/commonjs-everywhere) and [escodegen](https://github.com/Constellation/escodegen).
 
+### [wintersmith-tag](https://github.com/weiribao/wintersmith-tag)
 
+Plugin that allows you to add tags to articles and list articles by tag. [Example](http://thecoolwei.com/) ([source](https://github.com/weiribao/weiribao.github.io))
+ 
 ## Template Plugins
 
 ### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
