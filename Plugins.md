@@ -84,6 +84,10 @@ Uses [commonjs-everywhere](https://github.com/michaelficarra/commonjs-everywhere
 ### [wintersmith-tag](https://github.com/weiribao/wintersmith-tag)
 
 Plugin that allows you to add tags to articles and list articles by tag. [Example](http://thecoolwei.com/) ([source](https://github.com/weiribao/weiribao.github.io))
+
+### [wintersmith-nunjucks-content](https://github.com/mattly/wintersmith-nunjucks-content)
+
+Content plugin that lets you use nunjucks templates for your body content.
  
 ## Template Plugins
 
