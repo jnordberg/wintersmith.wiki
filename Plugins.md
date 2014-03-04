@@ -150,3 +150,8 @@ All in one: Browserify, Stylus, Coffee with UglifyJS and CleanCSS
 
 ### [wintersmith-clean-css](https://github.com/bcowdery/wintersmith-clean-css)
 Minifies `.css` files using [Clean-CSS](https://github.com/GoalSmashers/clean-css), ignoring already minified files (ending in `.min.css`).
+
+### Tools
+
+### [wp-to-wintersmith](https://github.com/davidbanham/wp-to-wintersmith)
+Will take a Wordpress dump file and make a fair fist of converting it to a Wintersmith blog.
