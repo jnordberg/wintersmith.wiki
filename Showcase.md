@@ -27,6 +27,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Georg Nebehay](http://www.gnebehay.com) - Academic website, computer vision, object tracking ([source](https://github.com/gnebehay/gnebehay.com))
 * [The Cool Wei](http://thecoolwei.com) - Personal blog ([source](https://github.com/weiribao/weiribao.github.io))
 * [Do You Even Code](http://doyouevencode.com) - Personal blog ([source](https://github.com/bob1029/doyouevencode))
+* [Mindthecode](http://mindthecode.com) - Personal Blog ([source](http://github.com/hyra.github.com))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
@@ -40,4 +41,3 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
-* [Mindthecode](http://mindthecode.com) - Personal Blog
