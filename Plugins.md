@@ -155,3 +155,6 @@ Minifies `.css` files using [Clean-CSS](https://github.com/GoalSmashers/clean-cs
 
 ### [wp-to-wintersmith](https://github.com/davidbanham/wp-to-wintersmith)
 Will take a Wordpress dump file and make a fair fist of converting it to a Wintersmith blog.
+
+### [run-wintersmith](https://github.com/vanjacosic/run-wintersmith)
+Small Node module for controlling Wintersmith actions. Allows you to use Wintersmith with your task runner e.g. [gulp](https://github.com/gulpjs/gulp) or [Grunt](https://github.com/gruntjs/grunt).
