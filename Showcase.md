@@ -29,6 +29,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Do You Even Code](http://doyouevencode.com) - Personal blog ([source](https://github.com/bob1029/doyouevencode))
 * [Mindthecode](http://mindthecode.com) - Personal Blog ([source](http://github.com/hyra.github.com))
 * [technoholic.ca](http://technoholic.ca) - Personal Blog ([source](https://github.com/petethedude/wintersmith-blog))
+* [A Fair Measure of Happiness](http://fairmeasureofhappiness.com/) - Personal website and blog ([source](https://github.com/stubenbaines/fairmeasureofhappiness))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
