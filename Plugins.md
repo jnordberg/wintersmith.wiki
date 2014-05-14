@@ -29,6 +29,9 @@ Renders markdown content using [Pandoc](http://johnmacfarlane.net/pandoc/) inste
 
 [CoffeeScript](http://coffeescript.org/) plugin that renders `.coffee` to `.js`
 
+### [wintersmith-esnext](https://github.com/Aintaer/wintersmith-esnext)
+
+[ES6](https://github.com/square/esnext) plugin that transpiles ES6 Javascrript to ES5 Javascript. Includes the ES6 module transpiler from [square/es6-modules-transpiler](https://github.com/square/es6-module-transpiler)
 
 ### [wintersmith-less](https://github.com/jnordberg/wintersmith-less)
 
