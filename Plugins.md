@@ -134,6 +134,9 @@ Adds support for [handlebars](https://github.com/wycats/handlebars.js/) template
 
 Adds support for [liquid](https://github.com/Shopify/liquid) templates
 
+### [wintersmith-tally](https://github.com/raphm/wintersmith-tally)
+
+Adds support for [Tally](https://github.com/aral/tally) templates
 
 ## 1.0 plugins
 
