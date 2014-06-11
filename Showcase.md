@@ -30,6 +30,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Mindthecode](http://mindthecode.com) - Personal Blog ([source](http://github.com/hyra.github.com))
 * [technoholic.ca](http://technoholic.ca) - Personal Blog ([source](https://github.com/petethedude/wintersmith-blog))
 * [A Fair Measure of Happiness](http://fairmeasureofhappiness.com/) - Personal website and blog ([source](https://github.com/stubenbaines/fairmeasureofhappiness))
+* [alexandersynaptic.com](http://alexandersynaptic.com/) - Personal website ([source](https://github.com/synapticism/alexandersynaptic.com))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
