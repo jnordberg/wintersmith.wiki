@@ -20,6 +20,11 @@ Minimal plugin to connect wintersmith with [nap](https://github.com/craigspaeth/
 Renders markdown content using [Pandoc](http://johnmacfarlane.net/pandoc/) instead of [marked](https://github.com/chjj/marked).
 
 
+### [wintersmith-markdown-it](https://github.com/dwaite/wintersmith-markdown-it)
+
+Renders markdown content using [Markdown-it](https://github.com/markdown-it/markdown-it) instead of [marked](https://github.com/chjj/marked).
+
+
 ### [wintersmith-component](https://github.com/lvivier/wintersmith-component)
 
 [Component](https://github.com/component/component) plugin for building better web applications with wintersmith.
