@@ -82,6 +82,9 @@ Combines and compresses all configured `.js` files into a single file.
 
 Plugin that provides url redirections where headers cannot be modified.
 
+### [wintersmith-robots](https://github.com/mitchchn/wintersmith-robots)
+
+Plugin that generates a 'robots.txt' file for search engines and indexers.
 
 ### [wintersmith-jsbundler](https://github.com/jnordberg/wintersmith-jsbundler)
 
