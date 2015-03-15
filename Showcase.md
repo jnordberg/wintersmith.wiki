@@ -33,6 +33,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [alexandersynaptic.com](http://alexandersynaptic.com/) - Personal website ([source](https://github.com/synapticism/alexandersynaptic.com))
 * [m0ngr31.us](http://m0ngr31.us/) - Personal blog ([source](https://bitbucket.org/m0ngr31/website))
 * [Photography Portfolio](http://davidbouchat.com) - ([source](https://github.com/bootsc/brussels))
+* [Harquail.com](http://www.harquail.com) - ([source](https://github.com/harquail/portfolio-wintersmith))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
@@ -46,4 +47,3 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
-* [Harquail.com](http://www.harquail.com) - Personal website of Nook Harquail
