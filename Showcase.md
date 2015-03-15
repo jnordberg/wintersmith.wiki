@@ -33,7 +33,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [alexandersynaptic.com](http://alexandersynaptic.com/) - Personal website ([source](https://github.com/synapticism/alexandersynaptic.com))
 * [m0ngr31.us](http://m0ngr31.us/) - Personal blog ([source](https://bitbucket.org/m0ngr31/website))
 * [Photography Portfolio](http://davidbouchat.com) - ([source](https://github.com/bootsc/brussels))
-* [Harquail.com](http://www.harquail.com) - ([source](https://github.com/harquail/portfolio-wintersmith))
+* [Harquail.com](http://www.harquail.com) - Personal website & portfolio ([source](https://github.com/harquail/portfolio-wintersmith))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
