@@ -1,5 +1,6 @@
 Sites built using Wintersmith. Feel free to add yours to the list!
 
+* [maps-on-blackboard](http://maps-on-blackboard.com/) ([source](https://github.com/maps-on-blackboard/maps-on-blackboard-wintersmith))
 * [Wintersmith gh-pages](http://jnordberg.github.com/wintersmith/) ([source](https://github.com/jnordberg/wintersmith/tree/gh-pages/src))
 * [ηBits Syria](http://www.etabits.com/) Web Consultancy & Development Company Website ([source](https://github.com/etabits/website))
 * [tlvince-portfolio](http://portfolio.tlvince.com/) ([source](https://github.com/tlvince/portfolio))
