@@ -11,7 +11,6 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [MrFrisby](http://mrfrisby.com) - Personal Website & Blog ([source](https://github.com/scfrisby/mrfrisby.com/))
 * [Chris Buttery](http://chrisbuttery.com) - Personal Blog ([source](https://github.com/chrisbuttery/chrisbuttery.com))
 * [Juan Olvera](http://juanolvera.com) - personal blog ([source](https://github.com/thinkxl/blog))
-* [Robert Katzki](http://katzki.de) - Personal Website ([source](https://github.com/ro-ka/ro-ka.github.io))
 * [Undoware](https://undoware.ca) - UX Journal ([source](https://github.com/undoware/www-undoware-ca))
 * [Monty's Sammelsurium](http://blog.pagansoft.de) - Personal Blog ([source](https://github.com/magicmonty/blog))
 * [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
@@ -48,3 +47,4 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
+* [Robert Katzki](http://katzki.de) - Personal Website
