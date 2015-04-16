@@ -47,6 +47,11 @@ Renders markdown content using [Markdown-it](https://github.com/markdown-it/mark
 
 Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com/andrew/node-sass) and optionally minifies them using [clean-css](https://github.com/GoalSmashers/clean-css).
 
+### [wintersmith-libsass](https://github.com/rafinskipg/wintersmith-libsass)
+
+Updated version of wintersmith-node-sass, with latests version of node-sass and clean-css, actively mantained.
+
+Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com/andrew/node-sass) and optionally minifies them using [clean-css](https://github.com/GoalSmashers/clean-css)
 
 ### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
 
