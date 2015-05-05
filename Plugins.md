@@ -1,5 +1,8 @@
 Plugin listing. If you write a plugin feel free to add it to this list. Plugins published on npm with the keyword `wintersmith-plugin` will also show up in the command line tool's plugin listing `wintersmith plugin list`.
 
+### [wintersmith-asis](https://github.com/luckyrandom/wintersmith-asis)
+Pass the content as is, so it will not be modified by other content plugins.
+
 ### [wintersmith-nap](https://github.com/etabits/wintersmith-nap)
 Minimal plugin to connect wintersmith with [nap](https://github.com/craigspaeth/nap), an asset manager (less/css, coffeescript/javascript and jst)
 
