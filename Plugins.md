@@ -45,6 +45,9 @@ Renders markdown content using [Markdown-it](https://github.com/markdown-it/mark
 
 [LESS](http://lesscss.org/) plugin that renders `.less` to `.css`
 
+### [wintersmith-autoprefixer-less](https://github.com/altano/wintersmith-autoprefixer-less)
+
+[LESS](http://lesscss.org/) plugin that renders `.less` to `.css` AND uses [Autoprefixer](https://github.com/postcss/autoprefixer) to add vendor prefixes to the resulting css.
 
 ### [wintersmith-node-sass](https://github.com/semfact/wintersmith-node-sass)
 
