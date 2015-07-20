@@ -32,6 +32,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [m0ngr31.us](http://m0ngr31.us/) - Personal blog ([source](https://bitbucket.org/m0ngr31/website))
 * [Photography Portfolio](http://davidbouchat.com) - ([source](https://github.com/bootsc/brussels))
 * [Harquail.com](http://www.harquail.com) - Personal website & portfolio ([source](https://github.com/harquail/portfolio-wintersmith))
+* [ablog](http://chixq.com/) - Personal blog (Simplified Chinese)([source](https://github.com/chixq/chixq.com))
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
