@@ -33,6 +33,9 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Photography Portfolio](http://davidbouchat.com) - ([source](https://github.com/bootsc/brussels))
 * [Harquail.com](http://www.harquail.com) - Personal website & portfolio ([source](https://github.com/harquail/portfolio-wintersmith))
 * [ablog](http://chixq.com/) - Personal blog (Simplified Chinese)([source](https://github.com/chixq/chixq.com))
+* [Seweryn Bidolach](http://softwarelondon.net) - Personal website & portfolio ([source](https://github.com/sbidolach/softwarelondon))
+
+
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
 
