@@ -57,6 +57,10 @@ Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com
 
 Updated version of wintersmith-node-sass, with latests version of node-sass and clean-css, actively mantained.
 
+### [wintersmith-node-sass-indented](https://github.com/propercursive/wintersmith-node-sass-indented)
+
+Compiles (indention-based) sass or scss to css. Based on combining approaches of the existing wintersmith-sass and wintersmith-node-sass plugins. Actively maintained.
+
 Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com/andrew/node-sass) and optionally minifies them using [clean-css](https://github.com/GoalSmashers/clean-css)
 
 ### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
