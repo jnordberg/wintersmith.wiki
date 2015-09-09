@@ -61,7 +61,7 @@ Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com
 
 ### [wintersmith-node-sass-indented](https://github.com/propercursive/wintersmith-node-sass-indented)
 
-Compiles (indention-based) sass or scss to css. Based on combining approaches of the existing wintersmith-sass and wintersmith-node-sass plugins. **Note:** Since the indention-based syntax is being phased out, this should only be used for legacy projects and it should be noted that node-sass versions may NOT be updated.
+Compiles (indention-based) sass or scss to css. Based on combining approaches of the existing wintersmith-sass and wintersmith-node-sass plugins.
 
 
 ### [wintersmith-sass](https://github.com/imothee/wintersmith-sass)
