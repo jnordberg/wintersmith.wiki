@@ -35,7 +35,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [ablog](http://chixq.com/) - Personal blog (Simplified Chinese)([source](https://github.com/chixq/chixq.com))
 * [Seweryn Bidolach](http://softwarelondon.net) - Personal website & portfolio ([source](https://github.com/sbidolach/softwarelondon))
 * [Karan Sikka](http://ctrl-c.club/~ksikka) - Technical blog ([source](https://github.com/ksikka/readingblog))
-
+* [MozVR](http://mozvr.com) - Team site ([source](https://github.com/MozVR/mozvr-site))
 
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
