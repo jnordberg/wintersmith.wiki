@@ -1,3 +1,4 @@
+```javascript
     module.exports = function (env, callback) {
 
       function Page() {
@@ -30,3 +31,4 @@
       env.registerGenerator('magic', gen);
       callback();
     };
+```
