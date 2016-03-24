@@ -21,7 +21,6 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Paul C Pederson](http://paulcpederson.com) Personal blog of front-end designer/developer Paul C Pederson
 * [Particles & Waves](http://nason.us) Personal blog of Michael Nason ([source](https://github.com/nason/nason.github.io))
 * [Chad Lee](http://chadly.net) Personal website ([source](https://github.com/chadly/chadly.net))
-* [Samuel Ondrek](http://ondrek.me) - Talking about Javascript, Node and UX ([source](https://github.com/ondrek/blog))
 * [Georg Nebehay](http://www.gnebehay.com) - Academic website, computer vision, object tracking ([source](https://github.com/gnebehay/gnebehay.com))
 * [The Cool Wei](http://thecoolwei.com) - Personal blog ([source](https://github.com/weiribao/weiribao.github.io))
 * [Do You Even Code](http://doyouevencode.com) - Personal blog ([source](https://github.com/bob1029/doyouevencode))
