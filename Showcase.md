@@ -36,6 +36,8 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Karan Sikka](http://ctrl-c.club/~ksikka) - Technical blog ([source](https://github.com/ksikka/readingblog))
 * [MozVR](http://mozvr.com) - Team site ([source](https://github.com/MozVR/mozvr-site))
 * [Mati Pruvost](http://matipruvost.github.io/) - Personal Blog ([source](https://github.com/MatiPruvost/blog))
+* [Khivi](http://khivi.com]/) - Personal Blog ([source](https://github.com/khivi/khivi.github.io))
+
 
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
@@ -51,3 +53,4 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
 * [Robert Katzki](http://katzki.de) - Personal Website
+* [Khivi](http://khivi.com]/) - Personal Blog 
