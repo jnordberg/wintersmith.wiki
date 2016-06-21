@@ -53,4 +53,4 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
 * [Robert Katzki](http://katzki.de) - Personal Website
-* [Khivi](http://khivi.com]/) - Personal Blog 
+* [Khivi](https://khivi.com/) - Personal Blog 
