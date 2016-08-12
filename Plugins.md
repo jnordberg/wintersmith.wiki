@@ -49,6 +49,9 @@ Renders markdown content using [Markdown-it](https://github.com/markdown-it/mark
 
 [LESS](http://lesscss.org/) plugin that renders `.less` to `.css` AND uses [Autoprefixer](https://github.com/postcss/autoprefixer) to add vendor prefixes to the resulting css.
 
+### [wintersmith-sassify](https://github.com/btippett/wintersmith-sassify)
+The Wintersmith Sassify plugin is the most configurable [Node Sass](https://github.com/sass/node-sass) plugin available for Wintersmith. There are a number of Sass compilation plugins that have been developed throughout the years but Wintersmith Sassify is the first to fully support all configuration options available in Node Sass 3.
+
 ### [wintersmith-node-sass](https://github.com/semfact/wintersmith-node-sass)
 
 Compiles [sass](http://sass-lang.com) files using [node-sass](https://github.com/andrew/node-sass) and optionally minifies them using [clean-css](https://github.com/GoalSmashers/clean-css).
