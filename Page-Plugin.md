@@ -4,7 +4,7 @@ The page plugin provides some features useful for managing your content.
 
 ## Filename Templating
 
-If you specify a `filename` in in your metadata you can redirect where the page is rendered (its url/permalink). Filenames will be resolved from the directory they reside in so for `foo/bar.md` with a filename of `moo.html` the output will be `foo/moo.html`. To create absolute filenames you can use a leading slash (e.g. `/moo.html`).
+If you specify a `filename` in your metadata you can redirect where the page is rendered (its url/permalink). Filenames will be resolved from the directory they reside in so for `foo/bar.md` with a filename of `moo.html` the output will be `foo/moo.html`. To create absolute filenames you can use a leading slash (e.g. `/moo.html`).
 
 You can also create the filenames dynamically using a mini templating language.
 
