@@ -36,6 +36,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Karan Sikka](http://ctrl-c.club/~ksikka) - Technical blog ([source](https://github.com/ksikka/readingblog))
 * [MozVR](http://mozvr.com) - Team site ([source](https://github.com/MozVR/mozvr-site))
 * [Mati Pruvost](http://matipruvost.github.io/) - Personal Blog ([source](https://github.com/MatiPruvost/blog))
+* [Max Irwin](https://max.io/) - Personal Blog ([source](https://github.com/binarymax/max.io))
 
 
 
