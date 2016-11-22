@@ -9,7 +9,6 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Matthew Newton](http://mnewton.com) - Personal Website & Blog ([source](https://github.com/mnewt/mnewt.github.com))
 * [MrFrisby](http://mrfrisby.com) - Personal Website & Blog ([source](https://github.com/scfrisby/mrfrisby.com/))
 * [Chris Buttery](http://chrisbuttery.com) - Personal Blog ([source](https://github.com/chrisbuttery/chrisbuttery.com))
-* [Juan Olvera](http://juanolvera.com) - personal blog ([source](https://github.com/thinkxl/blog))
 * [Undoware](https://undoware.ca) - UX Journal ([source](https://github.com/undoware/www-undoware-ca))
 * [Monty's Sammelsurium](http://blog.pagansoft.de) - Personal Blog ([source](https://github.com/magicmonty/blog))
 * [Luke Vivier](http://luke.vivier.ca) - Personal Blog ([source](https://github.com/lvivier/luke.vivier.ca))
