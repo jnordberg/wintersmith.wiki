@@ -46,7 +46,6 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [oyunlar](http://www.flashoyunlarioyna.com)
 * [Saneef Ansari] (http://saneef.com) - Personal Website
 * [Furkot Help](http://help.furkot.com) - Help pages for [Furkot - Road Trip Planner](http://furkot.com)
-* [MedExtra](https://www.medextra.com/) - Health Services
 * [Rapsli.ch](http://rapsli.ch) - Personal blog, based on Wintersmith with the Nunchucks Plugin
 * [Powma.com](http://powma.com) - Professional portfolio site
 * [Fairuz Lyrics](http://fairuz.lastown.com/) - Arabian Diva Fairuz's Lyrics ([About](http://fairuz.lastown.com/about.html))
