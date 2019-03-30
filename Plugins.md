@@ -118,6 +118,10 @@ Plugin that allows you to add tags to articles and list articles by tag. ([sourc
 ### [wintersmith-nunjucks-content](https://github.com/mattly/wintersmith-nunjucks-content)
 
 Content plugin that lets you use nunjucks templates for your body content.
+
+### [wintersmith-feed](https://github.com/valantonini/wintersmith-feed)
+
+Plugin to generate feed.xml for rss.
  
 ## Template Plugins
 
