@@ -126,7 +126,12 @@ Plugin to generate feed.xml for rss.
 ### [wintersmith-paginator](https://github.com/valantonini/wintersmith-paginator)
 
 A JS implementation of paginator.coffee with additional pageCount variable
- 
+  
+### [wintersmith-search](https://github.com/valantonini/wintersmith-search)
+
+Plugin to generate a search.json to be used with [Simple-Jekyll-Search](https://github.com/christian-fei/Simple-Jekyll-Search)
+
+
 ## Template Plugins
 
 ### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
