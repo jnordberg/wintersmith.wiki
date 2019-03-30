@@ -123,6 +123,10 @@ Content plugin that lets you use nunjucks templates for your body content.
 
 Plugin to generate feed.xml for rss.
  
+### [wintersmith-paginator](https://github.com/valantonini/wintersmith-paginator)
+
+A JS implementation of paginator.coffee with additional pageCount variable
+ 
 ## Template Plugins
 
 ### [wintersmith-nunjucks](https://github.com/jbuck/wintersmith-nunjucks)
