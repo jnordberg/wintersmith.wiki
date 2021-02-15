@@ -4,7 +4,6 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [maps-on-blackboard](http://maps-on-blackboard.com/) ([source](https://github.com/maps-on-blackboard/maps-on-blackboard-wintersmith))
 * [ηBits Syria](http://www.etabits.com/) Web Consultancy & Development Company Website ([source](https://github.com/etabits/website))
 * [tlvince-portfolio](http://portfolio.tlvince.com/) ([source](https://github.com/tlvince/portfolio))
-* [jonahkagan.me](http://jonahkagan.me) ([source](http://github.com/jonahkagan/jonahkagan.me)) - personal portfolio site
 * [blog.elfilo.net](http://blog.elfilo.net) ([source](https://github.com/karlosgliberal/karlosgliberal.github.com)) - Personal Blog
 * [Matthew Newton](http://mnewton.com) - Personal Website & Blog ([source](https://github.com/mnewt/mnewt.github.com))
 * [MrFrisby](http://mrfrisby.com) - Personal Website & Blog ([source](https://github.com/scfrisby/mrfrisby.com/))
@@ -25,7 +24,6 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [technoholic.ca](http://technoholic.ca) - Personal Blog ([source](https://github.com/petethedude/wintersmith-blog))
 * [A Fair Measure of Happiness](http://fairmeasureofhappiness.com/) - Personal website and blog ([source](https://github.com/stubenbaines/fairmeasureofhappiness))
 * [alexandersynaptic.com](http://alexandersynaptic.com/) - Personal website ([source](https://github.com/synapticism/alexandersynaptic.com))
-* [m0ngr31.us](http://m0ngr31.us/) - Personal blog ([source](https://bitbucket.org/m0ngr31/website))
 * [Photography Portfolio](http://davidbouchat.com) - ([source](https://github.com/bootsc/brussels))
 * [Harquail.com](http://www.harquail.com) - Personal website & portfolio ([source](https://github.com/harquail/portfolio-wintersmith))
 * [ablog](http://chixq.com/) - Personal blog (Simplified Chinese)([source](https://github.com/chixq/chixq.com))
