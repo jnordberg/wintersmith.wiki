@@ -36,7 +36,7 @@ Sites built using Wintersmith. Feel free to add yours to the list!
 * [Spine.js docs](spine.github.io) - JS framework docs ([source](https://github.com/spine/spine.github.io))
 * [Annie Wilson](http://broccoliwilson.com/) - Portfolio ([source](https://github.com/anniewilson/portfolio-2017))
 * [Val Antonini](https://valantonini.com) - Personal website and blog ([source](https://github.com/valantonini/arakawa))
-* [Jim Kang](https://jimkang.com/weblog) - Personal weblog ([source](https://github.com/jimkang/jimkang.github.io))
+* [Jim Kang](https://jimkang.com/weblog) - Personal weblog ([source](https://github.com/jimkang/weblog-src))
 
 
 **Closed source ![:panda_face:](http://assets.github.com/images/icons/emoji/panda_face.png)**
